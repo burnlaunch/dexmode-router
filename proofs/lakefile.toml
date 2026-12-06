@@ -1,0 +1,5 @@
+name = "dexmode-proofs"
+defaultTargets = ["DexmodeProofs"]
+
+[[lean_lib]]
+name = "DexmodeProofs"
